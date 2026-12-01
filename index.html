@@ -1,1 +1,304 @@
 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NECTAR Important Notice</title>
+
+<style>
+
+/* UNIVERSAL SETTINGS */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 50px;
+    overflow: hidden;
+    background: #000e21;
+    font-family: Calibri, Arial, sans-serif;
+}
+
+/* MAIN NOTICE BAR */
+
+.notice-bar {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: #000e21;
+}
+
+/* STATIC IMPORTANT NOTICE */
+
+.notice-title {
+    flex: 0 0 auto;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 22px 0 18px;
+
+    background: #000e21;
+    color: #FF2400;
+
+    font-size: 21px;
+    font-weight: bold;
+    line-height: 1;
+
+    white-space: nowrap;
+    z-index: 10;
+}
+
+/* SCROLLING AREA */
+
+.notice-scroll-area {
+    flex: 1 1 auto;
+    min-width: 0;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+    background: #000e21;
+}
+
+/* SCROLLING TRACK */
+
+.notice-track {
+    display: flex;
+    align-items: center;
+
+    width: max-content;
+    flex-shrink: 0;
+
+    white-space: nowrap;
+
+    animation: noticeScroll 45s linear infinite;
+    will-change: transform;
+}
+
+/* PAUSE ON MOUSE HOVER */
+
+.notice-scroll-area:hover .notice-track {
+    animation-play-state: paused;
+}
+
+/* CLICKABLE NOTICE */
+
+.notice-link {
+    display: inline-flex;
+    align-items: center;
+
+    text-decoration: none;
+    color: #ffffff;
+
+    cursor: pointer;
+    white-space: nowrap;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* NOTICE TEXT */
+
+.notice-text {
+    color: #ffffff;
+
+    font-family: Calibri, Arial, sans-serif;
+    font-size: 19px;
+    font-weight: normal;
+
+    line-height: 50px;
+    white-space: nowrap;
+}
+
+/* SEPARATOR */
+
+.notice-separator {
+    display: inline-block;
+
+    padding: 0 35px;
+
+    color: #ffffff;
+    font-size: 19px;
+    line-height: 50px;
+}
+
+/* CONTINUOUS ANIMATION */
+
+@keyframes noticeScroll {
+
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+
+}
+
+/* TABLET RESPONSIVE */
+
+@media screen and (max-width: 1024px) {
+
+    .notice-title {
+        font-size: 19px;
+        padding-left: 14px;
+        padding-right: 16px;
+    }
+
+    .notice-text {
+        font-size: 18px;
+    }
+
+    .notice-separator {
+        padding-left: 28px;
+        padding-right: 28px;
+    }
+
+}
+
+/* MOBILE RESPONSIVE */
+
+@media screen and (max-width: 600px) {
+
+    html, body {
+        height: 44px;
+    }
+
+    .notice-bar {
+        height: 44px;
+    }
+
+    .notice-title {
+        height: 44px;
+
+        font-size: 15px;
+
+        padding-left: 8px;
+        padding-right: 9px;
+    }
+
+    .notice-scroll-area {
+        height: 44px;
+    }
+
+    .notice-text {
+        font-size: 15px;
+        line-height: 44px;
+    }
+
+    .notice-separator {
+        font-size: 15px;
+        line-height: 44px;
+
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+}
+
+/* EXTRA SMALL MOBILE DEVICES */
+
+@media screen and (max-width: 380px) {
+
+    .notice-title {
+        font-size: 13px;
+        padding-left: 6px;
+        padding-right: 7px;
+    }
+
+    .notice-text {
+        font-size: 14px;
+    }
+
+    .notice-separator {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+}
+
+/* ACCESSIBILITY: REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .notice-track {
+        animation-duration: 120s;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="notice-bar">
+
+    <!-- STATIC IMPORTANT NOTICE -->
+
+    <div class="notice-title">
+        Important Notice:
+    </div>
+
+    <!-- SCROLLING NOTIFICATION -->
+
+    <div class="notice-scroll-area">
+
+        <div class="notice-track">
+
+            <!-- FIRST NOTIFICATION -->
+
+            <a
+                class="notice-link"
+                href="https://pims.nectar.org.in/portal/sharing/rest/content/items/d69dba677c0a4ac19291db462175f795/data"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+
+                <span class="notice-text">
+                    COFHA Tentative Schedule is now available (Click here to view the schedule).
+                </span>
+
+            </a>
+
+            <span class="notice-separator">|</span>
+
+            <!-- REPEATED NOTIFICATION FOR CONTINUOUS SCROLL -->
+
+            <a
+                class="notice-link"
+                href="https://pims.nectar.org.in/portal/sharing/rest/content/items/d69dba677c0a4ac19291db462175f795/data"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+
+                <span class="notice-text">
+                    COFHA Tentative Schedule is now available (Click here to view the schedule).
+                </span>
+
+            </a>
+
+            <span class="notice-separator">|</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+
